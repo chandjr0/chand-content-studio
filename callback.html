@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>TikTok connected · Chand Content Studio</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#222}textarea{width:100%;height:110px;font:14px monospace}button{padding:10px 18px;font-size:16px;margin-top:8px}</style></head><body>
+<h1>Almost done</h1><p id="msg">Copy the text below and paste it into the Content Studio terminal.</p>
+<textarea id="out" readonly></textarea><br><button onclick="navigator.clipboard.writeText(document.getElementById('out').value);this.textContent='Copied'">Copy</button>
+<p>This page stores and sends nothing; the code only works once and expires in a few minutes.</p>
+<script>var u=new URL(location.href);document.getElementById('out').value=u.search?u.href:'';if(u.searchParams.get('error'))document.getElementById('msg').textContent='TikTok said: '+u.searchParams.get('error')+' '+(u.searchParams.get('error_description')||'');if(!u.search)document.getElementById('msg').textContent='No login code here. Start the connection from the Content Studio.';</script>
+</body></html>
